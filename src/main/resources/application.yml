@@ -1,0 +1,13 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: walmart-api
+
+
+    
+logging:
+  level:
+    com.walmart.go: DEBUG
+    org.springframework: INFO
